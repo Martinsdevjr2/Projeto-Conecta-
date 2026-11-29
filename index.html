@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>conecta+ | Internet de fibra óptica</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (ícones de check/xmark dos planos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS do site (carregado uma única vez) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="main-header">
+    <div class="header-container">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo">conecta<span class="plus-sign">+</span></a>
+
+      <!-- Menu de navegação -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Menu principal">
+        <ul class="nav-links">
+          <li><a href="#planos" class="nav-link">Planos</a></li>
+          <li><a href="#cobertura" class="nav-link">Área de cobertura</a></li>
+          <li><a href="#saiba-mais" class="nav-link">Sobre</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Ações: botão CTA + hambúrguer (hambúrguer só aparece no celular) -->
+      <div class="header-actions">
+        <a href="#planos" class="btn-cta">Quero contratar</a>
+
+        <button type="button" class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero-section" id="inicio">
+      <div class="hero-container">
+
+        <div class="hero-content">
+          <div class="subtitle-wrapper">
+            <span class="line"></span>
+            <span class="hero-subtitle">INTERNET QUE ACOMPANHA VOCÊ</span>
+          </div>
+
+          <h1 class="hero-title">
+            Conexão forte para uma vida <span class="highlight">em movimento.</span>
+          </h1>
+
+          <p class="hero-description">
+            Fibra óptica de verdade, atendimento próximo e planos que cabem no seu momento.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#planos" class="btn-primary">
+              Conheça os planos <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#saiba-mais" class="btn-outline">saiba mais</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Consulta de CEP (flutuante, vaza para fora do hero) -->
+      <div class="cep-floating-box" id="cobertura">
+        <form class="cep-form" onsubmit="event.preventDefault();">
+          <input
+            type="text"
+            placeholder="digite o seu CEP"
+            aria-label="CEP"
+            class="cep-input"
+            maxlength="9"
+            inputmode="numeric"
+            autocomplete="postal-code"
+          />
+          <button type="submit" class="cep-button">Consultar disponibilidade</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURES ===================== -->
+    <section class="features-section" id="saiba-mais">
+      <div class="container">
+
+        <header class="section-header">
+          <div class="header-left">
+            <span class="subtitle">TUDO CONECTADO</span>
+            <h2 class="title">Tecnologia que facilita o seu dia.</h2>
+          </div>
+          <div class="header-right">
+            <p class="description">
+              Desde o primeiro clique você conta com uma conexão estável, rápida e feita para durar.
+            </p>
+          </div>
+        </header>
+
+        <div class="cards-grid">
+
+          <div class="card">
+            <div class="icon-box">
+              <img class="wifi" src="image/svg wi-fi.svg" alt="">
+            </div>
+            <h3 class="card-title">Fibra com tecnologia de ponta</h3>
+            <p class="card-text">Sinal estável e velocidade de verdade em todos os cantos.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon-box">
+              <img class="wifi2" src="image/svg wi-f 22.svg" alt="">
+            </div>
+            <h3 class="card-title">Wi-Fi 6 incluso</h3>
+            <p class="card-text">Mais dispositivos conectados, menos interferências.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon-box">
+              <img class="headset" src="image/svg-headset.png" alt="">
+            </div>
+            <h3 class="card-title">Suporte 24 horas</h3>
+            <p class="card-text">Suporte humano a qualquer hora que você precisar.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PLANOS ===================== -->
+    <section class="plans-section" id="planos">
+      <div class="container">
+
+        <header class="plans-header">
+          <span class="plans-subtitle">ESCOLHA A SUA VELOCIDADE</span>
+          <h2 class="plans-title">Um plano do seu jeito.</h2>
+        </header>
+
+        <div class="plans-grid">
+
+          <!-- Conecta Essencial -->
+          <div class="plan-card dark-card">
+            <span class="card-category">CONECTA ESSENCIAL</span>
+            <div class="speed">400 <span class="unit">Mbps</span></div>
+            <p class="plan-desc">para navegar, trabalhar e acompanhar tudo que quiser.</p>
+
+            <hr class="divider" />
+
+            <span class="price-label">A partir de</span>
+            <div class="price">
+              <span class="currency">R$</span> 89,90<span class="period">/mês</span>
+            </div>
+
+            <ul class="features-list">
+              <li class="negative"><i class="fa-solid fa-xmark negative"></i>Instalação grátis</li>
+              <li class="negative"><i class="fa-solid fa-xmark negative"></i>Roteador Wi-Fi incluso</li>
+              <li class="negative"><i class="fa-solid fa-xmark negative"></i>Fidelidade de 12 meses</li>
+            </ul>
+
+            <a href="#" class="btn btn-white">Quero este plano!</a>
+          </div>
+
+          <!-- Conecta Plus -->
+          <div class="plan-card light-card">
+            <span class="card-category">CONECTA PLUS</span>
+            <div class="speed">600 <span class="unit">Mbps</span></div>
+            <p class="plan-desc">Mais velocidade para uma rotina de trabalho rápida e sem lentidão.</p>
+
+            <hr class="divider" />
+
+            <span class="price-label">A partir de</span>
+            <div class="price">
+              <span class="currency">R$</span> 139,90<span class="period">/mês</span>
+            </div>
+
+            <ul class="features-list">
+              <li class="positive"><i class="fa-solid fa-check positive"></i>Instalação grátis</li>
+              <li class="negative"><i class="fa-solid fa-xmark negative"></i>Roteador Wi-Fi incluso</li>
+              <li class="negative"><i class="fa-solid fa-xmark negative"></i>Fidelidade de 12 meses</li>
+            </ul>
+
+            <a href="#" class="btn btn-navy">Quero este plano!</a>
+          </div>
+
+          <!-- Conecta Prime (com selo "Mais contratado!") -->
+          <div class="plan-card dark-card">
+            <span class="badge">Mais contratado!</span>
+            <span class="card-category">CONECTA PRIME</span>
+            <div class="speed">800 <span class="unit">Mbps</span></div>
+            <p class="plan-desc">Velocidade de sobra para sua casa, jogos e streamings.</p>
+
+            <hr class="divider" />
+
+            <span class="price-label">A partir de</span>
+            <div class="price">
+              <span class="currency">R$</span> 219,90<span class="period">/mês</span>
+            </div>
+
+            <ul class="features-list">
+              <li class="positive"><i class="fa-solid fa-check positive"></i>Instalação grátis</li>
+              <li class="positive"><i class="fa-solid fa-check positive"></i>Roteador Wi-Fi incluso</li>
+              <li class="positive"><i class="fa-solid fa-check positive"></i>Fidelidade de 12 meses</li>
+            </ul>
+
+            <a href="#" class="btn btn-white">Quero este plano!</a>
+          </div>
+
+        </div>
+
+        <!-- ===================== BANNER DE SUPORTE + MASCOTE ===================== -->
+        <div class="support-banner" id="contato">
+
+          <!-- Mascote (sobreposto ao banner) -->
+          <div class="mascot-wrapper">
+            <img
+              src="image/tecnico-png.png"
+              alt="Atendente técnico da conecta+"
+              class="mascot-img"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+
+          <div class="banner-content">
+            <div class="banner-text">
+              <span class="banner-subtitle">PRECISA DE AJUDA?</span>
+              <h3 class="banner-title">Estamos do outro lado da tela.</h3>
+              <p class="banner-desc">Fale com um de nossos especialistas, tire suas dúvidas sobre instalação, planos e área de cobertura.</p>
+            </div>
+
+            <a href="#" class="btn-support">
+              <i data-lucide="message-circle"></i>
+              Quero falar com atendimento.
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <!-- Ícones Lucide -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    // --- Menu hambúrguer ---
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function toggleMenu() {
+      const isActive = navMenu.classList.toggle('active');
+      hamburger.classList.toggle('active');
+      hamburger.setAttribute('aria-expanded', isActive);
+      hamburger.setAttribute('aria-label', isActive ? 'Fechar menu' : 'Abrir menu');
+    }
+
+    hamburger.addEventListener('click', toggleMenu);
+
+    // Fecha o menu ao clicar em qualquer link
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (navMenu.classList.contains('active')) toggleMenu();
+      });
+    });
+
+    // --- Inicializa os ícones Lucide (sem isso os <i data-lucide> não aparecem) ---
+    if (window.lucide) lucide.createIcons();
+  </script>
+</body>
+</html>
